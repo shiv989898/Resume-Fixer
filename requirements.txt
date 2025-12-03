@@ -1,0 +1,10 @@
+python-docx==1.1.0
+PyPDF2==3.0.1
+google-genai
+python-dotenv==1.0.1
+Flask==3.0.0
+Flask-CORS==4.0.0
+Werkzeug==3.0.1
+reportlab==4.0.7
+Markdown==3.5.1
+pylatex==1.4.2

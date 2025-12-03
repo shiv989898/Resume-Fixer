@@ -1,0 +1,14 @@
+# Environment
+.env
+venv/
+__pycache__/
+*.pyc
+
+# Output files
+fixed_*.pdf
+fixed_*.docx
+output/
+
+# IDE
+.vscode/
+.idea/
